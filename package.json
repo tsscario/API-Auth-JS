@@ -1,0 +1,26 @@
+{
+  "name": "api-auth",
+  "version": "2.6.0",
+  "description": "Full HMAC auth implementation for Node.js client and server HTTP applications",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./express": "./src/middleware/express.js",
+    "./axios": "./src/middleware/axios.js"
+  },
+  "scripts": {
+    "test": "node --test test/**/*.test.js"
+  },
+  "keywords": [
+    "api",
+    "auth",
+    "hmac",
+    "authentication",
+    "signature"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
