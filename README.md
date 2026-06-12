@@ -11,7 +11,7 @@ ApiAuth implementa autenticação HMAC-SHA (compatível com AWS) para comunicaç
 ## Instalação
 
 ```sh
-cd /home/TARCISO.SCARIOT/projetos/api_auth_js
+cd api_auth_js
 npm install
 ```
 
